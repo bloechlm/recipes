@@ -11,6 +11,317 @@
   ],
   "recipes": [
     {
+      "id": "3c22b7cd-648b-4968-974f-3565c550b997",
+      "title": "Gebratener Truthahn",
+      "image": "https://raw.githubusercontent.com/bloechlm/recipes/main/recipe-images/34e86246-69b7-4d3d-ac13-aae8ab5e0e47.png",
+      "source": "https://www.gusto.at/rezepte/gebratener-truthahn",
+      "ingredients": [
+        [
+          "Gebratener Truthahn",
+          null,
+          " "
+        ],
+        [
+          "Truthahn (klein; ca. 5 kg)",
+          1,
+          ""
+        ],
+        [
+          "Apfel (Boskoop)",
+          3,
+          ""
+        ],
+        [
+          "Bio-Orange",
+          2,
+          ""
+        ],
+        [
+          "Butter",
+          100,
+          "g"
+        ],
+        [
+          "Zwiebel",
+          2,
+          ""
+        ],
+        [
+          "Geflügelfond",
+          500,
+          "ml"
+        ],
+        [
+          "Süßkartoffeln",
+          1,
+          "kg"
+        ],
+        [
+          "Milch (süß)",
+          200,
+          "ml"
+        ],
+        [
+          "Butter (kalt)",
+          60,
+          "g"
+        ],
+        [
+          "Cranberry",
+          250,
+          "g"
+        ],
+        [
+          "Orangensaft",
+          30,
+          "ml"
+        ],
+        [
+          "Rohrohrzucker",
+          30,
+          "g"
+        ],
+        [
+          "Salz",
+          null,
+          ""
+        ],
+        [
+          "Pfeffer",
+          null,
+          ""
+        ],
+        [
+          "Zimt",
+          null,
+          ""
+        ],
+        [
+          "Kardamom",
+          null,
+          ""
+        ],
+        [
+          "Honig",
+          null,
+          ""
+        ],
+        [
+          "Truthahn (klein; ca. 5 kg)",
+          1,
+          ""
+        ],
+        [
+          "Äpfel (Boskoop)",
+          3,
+          ""
+        ],
+        [
+          "Bio-Orange",
+          2,
+          ""
+        ],
+        [
+          "gButter",
+          100,
+          ""
+        ],
+        [
+          "Zwiebeln",
+          2,
+          ""
+        ],
+        [
+          "Geflügelfond",
+          500,
+          "ml"
+        ],
+        [
+          "Süßkartoffeln",
+          1,
+          "kg"
+        ],
+        [
+          "mlMilch (süß)",
+          200,
+          ""
+        ],
+        [
+          "gButter (kalt)",
+          60,
+          ""
+        ],
+        [
+          "Cranberry",
+          250,
+          "g"
+        ],
+        [
+          "Orangensaft",
+          30,
+          "ml"
+        ],
+        [
+          "Rohrohrzucker",
+          30,
+          "g"
+        ],
+        [
+          "Salz",
+          null,
+          ""
+        ],
+        [
+          "Pfeffer",
+          null,
+          ""
+        ],
+        [
+          "Kardamom",
+          null,
+          ""
+        ]
+      ],
+      "category": "Sonstiges",
+      "servings": 8,
+      "steps": [
+        "Rohr auf 190°C vorheizen. Truthahn innen und außen salzen und pfeffern und in einen Bräter setzen. 2 von den Äpfeln und Orangen grob würfeln, mit 2 EL von der Butter in den Bauchraum füllen, Öffnung mit einem Spieß verschließen. Restliche Butter schmelzen, den Truthahn damit bestreichen, verbliebene Butter mit 2 EL Honig und wenig Salz mischen und beiseite stellen.",
+        "Zwiebeln schälen, grob würfeln und in den Bräter geben. Truthahn mit der Hälfte des Fonds untergießen, im Rohr (untere Schiene / Gitterrost) ca. 40 Minuten braten. Truthahn wenden, Temperatur auf 160°C reduzieren und ca. 2,5 Stunden weitergaren; immer wieder mit restlichem Fond unter- und übergießen.",
+        "Für das Püree Süßkartoffeln schälen, würfeln und in Salzwasser weich kochen. Abseihen und ausdampfen lassen. Heiße Milch zugießen, Kartoffeln zerstampfen, kalte Butter einrühren. Püree mit Salz und Pfeffer abschmecken.",
+        "Für die Sauce übrigen Apfel schälen und grob raspeln. Mit den weiteren Zutaten, je 1 Prise Zimt und Kardamom und 1 EL Honig vermischen und bei mäßiger Hitze weich kochen.",
+        "Temperatur auf 200°C erhöhen, Truthahn mit der Honig-Butter bestreichen und knusprig fertig braten.",
+        "Truthahn aus dem Rohr nehmen, Saft durch ein Sieb gießen. Truthahn zerteilen, mit Bratensaft, Sauce und Püree servieren. Zusätzlich passen in Butter gedämpfte Karotten und Erbsen.",
+        "© GUSTO.at",
+        "1/6 Rohr auf 190°C vorheizen. Truthahn innen und außen salzen und pfeffern und in einen Bräter setzen. 2 von den Äpfeln und Orangen grob würfeln, mit 2 EL von der Butter in den Bauchraum füllen, Öffnung mit einem Spieß verschließen. Restliche Butter schmelzen, den Truthahn damit bestreichen, verbliebene Butter mit 2 EL Honig und wenig Salz mischen und beiseite stellen.",
+        "2/6 Zwiebeln schälen, grob würfeln und in den Bräter geben. Truthahn mit der Hälfte des Fonds untergießen, im Rohr (untere Schiene / Gitterrost) ca. 40 Minuten braten. Truthahn wenden, Temperatur auf 160°C reduzieren und ca. 2,5 Stunden weitergaren; immer wieder mit restlichem Fond unter- und übergießen.",
+        "3/6 Für das Püree Süßkartoffeln schälen, würfeln und in Salzwasser weich kochen. Abseihen und ausdampfen lassen. Heiße Milch zugießen, Kartoffeln zerstampfen, kalte Butter einrühren. Püree mit Salz und Pfeffer abschmecken.",
+        "4/6 Für die Sauce übrigen Apfel schälen und grob raspeln. Mit den weiteren Zutaten, je 1 Prise Zimt und Kardamom und 1 EL Honig vermischen und bei mäßiger Hitze weich kochen.",
+        "5/6 Temperatur auf 200°C erhöhen, Truthahn mit der Honig-Butter bestreichen und knusprig fertig braten.",
+        "6/6 Truthahn aus dem Rohr nehmen, Saft durch ein Sieb gießen. Truthahn zerteilen, mit Bratensaft, Sauce und Püree servieren. Zusätzlich passen in Butter gedämpfte Karotten und Erbsen.",
+        "Wie gefällt Ihnen dieses Rezept?",
+        "Sten Bewertung 1",
+        "Sten Bewertung 2",
+        "Sten Bewertung 3",
+        "Sten Bewertung 4",
+        "Sten Bewertung 5",
+        "Aus dem Heft:"
+      ],
+      "translations": {
+        "de": [
+          "Gebratener Truthahn",
+          "Gebratener Truthahn",
+          "Truthahn (klein; ca. 5 kg)",
+          "Apfel (Boskoop)",
+          "Bio-Orange",
+          "Butter",
+          "Zwiebel",
+          "Geflügelfond",
+          "Süßkartoffeln",
+          "Milch (süß)",
+          "Butter (kalt)",
+          "Cranberry",
+          "Orangensaft",
+          "Rohrohrzucker",
+          "Salz",
+          "Pfeffer",
+          "Zimt",
+          "Kardamom",
+          "Honig",
+          "Truthahn (klein; ca. 5 kg)",
+          "Äpfel (Boskoop)",
+          "Bio-Orange",
+          "g Butter",
+          "Zwiebeln",
+          "Geflügelfond",
+          "Süßkartoffeln",
+          "ml Milch (süß)",
+          "g Butter (kalt)",
+          "Cranberry",
+          "Orangensaft",
+          "Rohrohrzucker",
+          "Salz",
+          "Pfeffer",
+          "Kardamom",
+          "Rohr auf 190°C vorheizen. Truthahn innen und außen salzen und pfeffern und in einen Bräter setzen. 2 von den Äpfeln und Orangen grob würfeln, mit 2 EL von der Butter in den Bauchraum füllen, Öffnung mit einem Spieß verschließen. Restliche Butter schmelzen, den Truthahn damit bestreichen, verbliebene Butter mit 2 EL Honig und wenig Salz mischen und beiseite stellen.",
+          "Zwiebeln schälen, grob würfeln und in den Bräter geben. Truthahn mit der Hälfte des Fonds untergießen, im Rohr (untere Schiene / Gitterrost) ca. 40 Minuten braten. Truthahn wenden, Temperatur auf 160°C reduzieren und ca. 2,5 Stunden weitergaren; immer wieder mit restlichem Fond unter- und übergießen.",
+          "Für das Püree Süßkartoffeln schälen, würfeln und in Salzwasser weich kochen. Abseihen und ausdampfen lassen. Heiße Milch zugießen, Kartoffeln zerstampfen, kalte Butter einrühren. Püree mit Salz und Pfeffer abschmecken.",
+          "Für die Sauce übrigen Apfel schälen und grob raspeln. Mit den weiteren Zutaten, je 1 Prise Zimt und Kardamom und 1 EL Honig vermischen und bei mäßiger Hitze weich kochen.",
+          "Temperatur auf 200°C erhöhen, Truthahn mit der Honig-Butter bestreichen und knusprig fertig braten.",
+          "Truthahn aus dem Rohr nehmen, Saft durch ein Sieb gießen. Truthahn zerteilen, mit Bratensaft, Sauce und Püree servieren. Zusätzlich passen in Butter gedämpfte Karotten und Erbsen.",
+          "© GUSTO.at",
+          "1/6 Rohr auf 190°C vorheizen. Truthahn innen und außen salzen und pfeffern und in einen Bräter setzen. 2 von den Äpfeln und Orangen grob würfeln, mit 2 EL von der Butter in den Bauchraum füllen, Öffnung mit einem Spieß verschließen. Restliche Butter schmelzen, den Truthahn damit bestreichen, verbliebene Butter mit 2 EL Honig und wenig Salz mischen und beiseite stellen.",
+          "2/6 Zwiebeln schälen, grob würfeln und in den Bräter geben. Truthahn mit der Hälfte des Fonds untergießen, im Rohr (untere Schiene / Gitterrost) ca. 40 Minuten braten. Truthahn wenden, Temperatur auf 160°C reduzieren und ca. 2,5 Stunden weitergaren; immer wieder mit restlichem Fond unter- und übergießen.",
+          "3/6 Für das Püree Süßkartoffeln schälen, würfeln und in Salzwasser weich kochen. Abseihen und ausdampfen lassen. Heiße Milch zugießen, Kartoffeln zerstampfen, kalte Butter einrühren. Püree mit Salz und Pfeffer abschmecken.",
+          "4/6 Für die Sauce übrigen Apfel schälen und grob raspeln. Mit den weiteren Zutaten, je 1 Prise Zimt und Kardamom und 1 EL Honig vermischen und bei mäßiger Hitze weich kochen.",
+          "5/6 Temperatur auf 200°C erhöhen, Truthahn mit der Honig-Butter bestreichen und knusprig fertig braten.",
+          "6/6 Truthahn aus dem Rohr nehmen, Saft durch ein Sieb gießen. Truthahn zerteilen, mit Bratensaft, Sauce und Püree servieren. Zusätzlich passen in Butter gedämpfte Karotten und Erbsen.",
+          "Wie gefällt Ihnen dieses Rezept?",
+          "Sten Bewertung 1",
+          "Sten Bewertung 2",
+          "Sten Bewertung 3",
+          "Sten Bewertung 4",
+          "Sten Bewertung 5",
+          "Aus dem Heft:"
+        ],
+        "en": [
+          "Roast Turkey",
+          "Roast Turkey",
+          "Turkey (small; approx. 5 kg)",
+          "Apple (Boskoop)",
+          "Organic Orange",
+          "Butter",
+          "Onion",
+          "Chicken Stock",
+          "Sweet Potatoes",
+          "Milk (sweet)",
+          "Butter (cold)",
+          "Cranberry",
+          "Orange Juice",
+          "Raw Cane Sugar",
+          "Salt",
+          "Pepper",
+          "Cinnamon",
+          "Cardamom",
+          "Honey",
+          "Turkey (small; approx. 5 kg)",
+          "Apples (Boskoop)",
+          "Organic Orange",
+          "g Butter",
+          "Onions",
+          "Chicken Stock",
+          "Sweet Potatoes",
+          "ml Milk (sweet)",
+          "g Butter (cold)",
+          "Cranberry",
+          "Orange Juice",
+          "Raw Cane Sugar",
+          "Salt",
+          "Pepper",
+          "Cardamom",
+          "Preheat the oven to 190°C. Season the turkey inside and out with salt and pepper and place in a roasting pan. Roughly dice 2 of the apples and oranges, stuff them into the cavity with 2 tbsp of the butter, and secure the opening with a skewer. Melt the remaining butter, brush it over the turkey, mix the leftover butter with 2 tbsp of honey and a little salt, and set aside.",
+          "Peel the onions, roughly dice them, and add to the roasting pan. Pour half of the stock under the turkey, and roast in the oven (lower rack / wire rack) for approx. 40 minutes. Turn the turkey, reduce the temperature to 160°C, and continue cooking for approx. 2,5 hours; baste and pour the remaining stock over it repeatedly.",
+          "For the mash, peel the sweet potatoes, dice them, and cook until soft in salted water. Drain and let steam dry. Pour in the hot milk, mash the potatoes, and stir in the cold butter. Season the mash with salt and pepper to taste.",
+          "For the sauce, peel the remaining apple and grate it coarsely. Mix with the other ingredients, 1 pinch each of cinnamon and cardamom, and 1 tbsp of honey, and cook over medium heat until soft.",
+          "Increase the temperature to 200°C, brush the turkey with the honey-butter, and finish roasting until crispy.",
+          "Remove the turkey from the oven and strain the juices through a sieve. Carve the turkey and serve with the pan juices, sauce, and mash. Carrots and peas steamed in butter also go well with it.",
+          "© GUSTO.at",
+          "1/6 Preheat the oven to 190°C. Season the turkey inside and out with salt and pepper and place in a roasting pan. Roughly dice 2 of the apples and oranges, stuff them into the cavity with 2 tbsp of the butter, and secure the opening with a skewer. Melt the remaining butter, brush it over the turkey, mix the leftover butter with 2 tbsp of honey and a little salt, and set aside.",
+          "2/6 Peel the onions, roughly dice them, and add to the roasting pan. Pour half of the stock under the turkey, and roast in the oven (lower rack / wire rack) for approx. 40 minutes. Turn the turkey, reduce the temperature to 160°C, and continue cooking for approx. 2,5 hours; baste and pour the remaining stock over it repeatedly.",
+          "3/6 For the mash, peel the sweet potatoes, dice them, and cook until soft in salted water. Drain and let steam dry. Pour in the hot milk, mash the potatoes, and stir in the cold butter. Season the mash with salt and pepper to taste.",
+          "4/6 For the sauce, peel the remaining apple and grate it coarsely. Mix with the other ingredients, 1 pinch each of cinnamon and cardamom, and 1 tbsp of honey, and cook over medium heat until soft.",
+          "5/6 Increase the temperature to 200°C, brush the turkey with the honey-butter, and finish roasting until crispy.",
+          "6/6 Remove the turkey from the oven and strain the juices through a sieve. Carve the turkey and serve with the pan juices, sauce, and mash. Carrots and peas steamed in butter also go well with it.",
+          "How do you like this recipe?",
+          "Sten Rating 1",
+          "Sten Rating 2",
+          "Sten Rating 3",
+          "Sten Rating 4",
+          "Sten Rating 5",
+          "From the magazine:"
+        ]
+      }
+    },
+    {
       "id": "ae389874-76d8-4294-a733-8d3ec9235384",
       "title": "our US style Pickles",
       "image": "https://raw.githubusercontent.com/bloechlm/recipes/main/recipe-images/7ce84228-7e0b-4290-9214-dc1852a12497.png",
