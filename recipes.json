@@ -11,6 +11,162 @@
   ],
   "recipes": [
     {
+      "id": "e65a29d0-9871-42f8-8dfa-6b70c8f698f6",
+      "title": "Rindsrouladen",
+      "image": "https://raw.githubusercontent.com/bloechlm/recipes/main/recipe-images/3130f0d8-fa92-41ac-a0cc-4a5b65e41c5b.png",
+      "source": "",
+      "ingredients": [
+        [
+          "große Rindsschnitzel",
+          4,
+          "Stk"
+        ],
+        [
+          "Pfeffer",
+          1,
+          "Prise"
+        ],
+        [
+          "Salz",
+          1,
+          "Prise"
+        ],
+        [
+          "Senf",
+          4,
+          "EL"
+        ],
+        [
+          "Bauchspeck",
+          12,
+          "Schb"
+        ],
+        [
+          "Karotten",
+          2,
+          "Stk"
+        ],
+        [
+          "Zwiebel",
+          1,
+          "Stk"
+        ],
+        [
+          "Gewürzgurken (Essiggurken)",
+          2,
+          "Stk"
+        ],
+        [
+          "Mehl",
+          2,
+          "EL"
+        ],
+        [
+          "Öl",
+          100,
+          "ml"
+        ],
+        [
+          "Zwiebel (für die Sauce)",
+          1,
+          "Stk"
+        ],
+        [
+          "Karotte (für die Sauce)",
+          1,
+          "Stk"
+        ],
+        [
+          "Kapern",
+          12,
+          "Stk"
+        ],
+        [
+          "Mehl (zum Stauben)",
+          1,
+          "EL"
+        ],
+        [
+          "klare Rindsuppe",
+          500,
+          "ml"
+        ],
+        [
+          "Sauerrahm",
+          2,
+          "EL"
+        ]
+      ],
+      "category": "Sonstiges",
+      "servings": 4,
+      "steps": [
+        "Die Rindsschnitzel dünn klopfen und mit Salz sowie Pfeffer würzen.",
+        "Das Fleisch auf einer Seite mit Senf bestreichen, mit Bauchspeck, dünn geschnittenen Karotten, Zwiebelstücken und Essiggurken belegen.",
+        "Die Schnitzel einrollen und mit Zahnstochern oder Küchengarn fixieren.",
+        "Die Rouladen in Mehl wenden und in einem Topf mit Öl rundherum anbraten, danach herausheben und warm stellen.",
+        "Im verbliebenen Bratfett Zwiebeln, Karottenwürfel und Kapern anrösten, mit Mehl stauben und kurz mitrösten.",
+        "Das Mehl leicht bräunen lassen, mit klarer Rindsuppe ablöschen und glatt rühren.",
+        "Die Rouladen zurück in die Sauce geben und zugedeckt bei mittlerer Hitze etwa 60 Minuten (oder nach Bedarf länger) weich dünsten.",
+        "Vor dem Servieren Sauerrahm einrühren und die Sauce mit Senf, Salz und Pfeffer abschmecken."
+      ],
+      "translations": {
+        "de": [
+          "Rindsrouladen",
+          "große Rindsschnitzel",
+          "Pfeffer",
+          "Salz",
+          "Senf",
+          "Bauchspeck",
+          "Karotten",
+          "Zwiebel",
+          "Gewürzgurken (Essiggurken)",
+          "Mehl",
+          "Öl",
+          "Zwiebel (für die Sauce)",
+          "Karotte (für die Sauce)",
+          "Kapern",
+          "Mehl (zum Stauben)",
+          "klare Rindsuppe",
+          "Sauerrahm",
+          "Die Rindsschnitzel dünn klopfen und mit Salz sowie Pfeffer würzen.",
+          "Das Fleisch auf einer Seite mit Senf bestreichen, mit Bauchspeck, dünn geschnittenen Karotten, Zwiebelstücken und Essiggurken belegen.",
+          "Die Schnitzel einrollen und mit Zahnstochern oder Küchengarn fixieren.",
+          "Die Rouladen in Mehl wenden und in einem Topf mit Öl rundherum anbraten, danach herausheben und warm stellen.",
+          "Im verbliebenen Bratfett Zwiebeln, Karottenwürfel und Kapern anrösten, mit Mehl stauben und kurz mitrösten.",
+          "Das Mehl leicht bräunen lassen, mit klarer Rindsuppe ablöschen und glatt rühren.",
+          "Die Rouladen zurück in die Sauce geben und zugedeckt bei mittlerer Hitze etwa 60 Minuten (oder nach Bedarf länger) weich dünsten.",
+          "Vor dem Servieren Sauerrahm einrühren und die Sauce mit Senf, Salz und Pfeffer abschmecken."
+        ],
+        "en": [
+          "Beef roulades",
+          "large beef cutlets",
+          "pepper",
+          "salt",
+          "mustard",
+          "streaky bacon",
+          "carrots",
+          "onion",
+          "gherkins (pickles)",
+          "flour",
+          "oil",
+          "onion (for the sauce)",
+          "carrot (for the sauce)",
+          "capers",
+          "flour (for dusting)",
+          "clear beef broth",
+          "sour cream",
+          "Pound the beef cutlets thin and season with salt and pepper.",
+          "Spread mustard on one side of the meat, top with streaky bacon, thinly sliced carrots, onion pieces, and gherkins.",
+          "Roll up the cutlets and secure with toothpicks or kitchen twine.",
+          "Coat the roulades in flour and sear on all sides in a pot with oil, then remove and keep warm.",
+          "Brown onions, diced carrots, and capers in the remaining roasting fat, dust with flour, and sauté briefly.",
+          "Let the flour brown slightly, deglaze with clear beef broth, and stir until smooth.",
+          "Return the roulades to the sauce and simmer covered over medium heat for about 60 minutes (or longer as needed) until tender.",
+          "Stir in sour cream before serving and season the sauce with mustard, salt, and pepper."
+        ]
+      }
+    },
+    {
       "id": "3c22b7cd-648b-4968-974f-3565c550b997",
       "title": "Gebratener Truthahn",
       "image": "https://raw.githubusercontent.com/bloechlm/recipes/main/recipe-images/34e86246-69b7-4d3d-ac13-aae8ab5e0e47.png",
