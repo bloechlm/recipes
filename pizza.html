@@ -216,6 +216,26 @@
       body.in-menu .kitchen { transform: none; }
       .in-menu .description, .in-menu .choices, body.in-menu .stage::after, .returning-kitchen .intro-content { animation: none; }
     }
+    .session-header { display: flex; align-items: center; gap: 8px; }
+    .session-start { display: block; margin: 12px auto 0; }
+    .session-action { border: 1px solid #fff5; border-radius: 100px; padding: 8px 14px; background: #2a140dd9; }
+    .session-action:hover { background: #503022; }
+    .session-action:disabled { opacity: .6; }
+    .session-order-button { display: none; margin-top: 12px; }
+    body.pizza-session-active .session-order-button { display: inline-block; }
+    .session-status { margin: 10px 0 0; font-size: .875rem; }
+    .session-status:empty { display: none; }
+    .order-dialog { width: min(480px, calc(100% - 32px)); max-height: min(75dvh, 620px); padding: clamp(16px, 4vw, 25px); border: 1px solid #fff4; border-radius: 22px; background: #291b14; color: var(--ink); }
+    .order-dialog::backdrop { background: #110904a0; }
+    .order-dialog h2 { font-size: clamp(27px, 6vw, 40px); margin: 0; }
+    .order-dialog-head, .session-orders li { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .session-orders { list-style: none; padding: 0; margin: 12px 0 0; }
+    .session-orders li { padding: 8px 0; border-top: 1px solid #fff2; }
+    .session-orders button { flex: none; }
+    @media (max-width: 420px) {
+      .session-header { gap: 5px; }
+      .session-header .session-action, .session-header .back { padding-inline: 9px; font-size: .8rem; }
+    }
   </style>
 </head>
 <body>
@@ -236,8 +256,11 @@
   </div>
   <header>
     <a class="brand" href="./index.html" aria-label="Eva's &amp; Michi's – Rezeptübersicht"><img src="recipe-images/ee0d71b3-4c93-4646-b262-0432eb955c47.png" alt=""><span>Eva's &amp; Michi's</span></a>
-    <a class="back" href="./index.html">Home</a>
-    <button class="back kitchen-back" type="button" hidden>Zurück</button>
+    <div class="session-header">
+      <a class="back" href="./index.html">Home</a>
+      <button class="back kitchen-back" type="button" hidden>Zurück</button>
+      <button type="button" class="session-action session-list" hidden>Bestellliste (<span>0</span>)</button>
+    </div>
   </header>
   <main>
     <section class="intro" aria-labelledby="menu-title">
@@ -246,6 +269,8 @@
         <h1 id="menu-title">Pizzakarte</h1>
         <p class="subtitle">Was darf’s heute sein?</p>
         <button class="discover" type="button">Pizzas entdecken</button>
+        <button type="button" class="session-action session-start" hidden>Pizza-Session starten</button>
+        <p class="session-status session-start-status" role="status"></p>
       </div>
     </section>
     <section aria-label="Pizzasorten" hidden>
@@ -309,6 +334,16 @@
     <button type="button" class="previous-pizza" aria-label="Vorherige Pizza" disabled>↑</button>
     <button type="button" class="next-pizza" aria-label="Nächste Pizza">↓</button>
   </nav>
+  <dialog class="order-dialog" aria-labelledby="pizza-order-title">
+    <div class="order-dialog-head">
+      <h2 id="pizza-order-title">Bestellliste</h2>
+      <form method="dialog"><button class="session-action" aria-label="Bestellliste schließen">✕</button></form>
+    </div>
+    <p class="session-empty">Noch keine Pizza ausgewählt.</p>
+    <ol class="session-orders"></ol>
+    <p class="session-status" role="status"></p>
+  </dialog>
+  <script src="pizza-assets/pizza-session.js" defer></script>
   <script>
     const entries = Array.from(document.querySelectorAll('.order li'));
     const selectors = Array.from(document.querySelectorAll('.choices a'));
