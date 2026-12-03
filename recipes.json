@@ -12,6 +12,283 @@
   ],
   "recipes": [
     {
+      "id": "97e31dcd-ec55-434d-84ac-4e23b3f9379b",
+      "title": "Ramen-Suppe",
+      "image": "https://raw.githubusercontent.com/bloechlm/recipes/main/recipe-images/300adc41-01e4-4a77-af2a-b75667b066e2.webp",
+      "source": "https://www.einfachkochen.de/rezepte/ramen-suppe-so-gut-wie-das-original-japan",
+      "ingredients": [
+        [
+          "Person",
+          1,
+          ""
+        ],
+        [
+          "Für die Brühe der Ramen-Suppe",
+          null,
+          " "
+        ],
+        [
+          "1",
+          null,
+          ""
+        ],
+        [
+          "große Hühnerkeule",
+          null,
+          ""
+        ],
+        [
+          "1,20 Liter",
+          null,
+          ""
+        ],
+        [
+          "Wasser",
+          null,
+          ""
+        ],
+        [
+          "1 TL",
+          null,
+          ""
+        ],
+        [
+          "Salz",
+          null,
+          ""
+        ],
+        [
+          "1",
+          null,
+          ""
+        ],
+        [
+          "Karotte",
+          null,
+          ""
+        ],
+        [
+          "¼",
+          null,
+          ""
+        ],
+        [
+          "Sellerieknolle",
+          null,
+          ""
+        ],
+        [
+          "1",
+          null,
+          ""
+        ],
+        [
+          "große Zwiebel",
+          null,
+          ""
+        ],
+        [
+          "5",
+          null,
+          ""
+        ],
+        [
+          "schwarze Pfefferkörner",
+          null,
+          ""
+        ],
+        [
+          "1",
+          null,
+          ""
+        ],
+        [
+          "Lorbeerblatt",
+          null,
+          ""
+        ],
+        [
+          "einige Petersilienstiele",
+          null,
+          ""
+        ],
+        [
+          "Für die Suppeneinlage",
+          null,
+          " "
+        ],
+        [
+          "2",
+          null,
+          ""
+        ],
+        [
+          "Hähnchenbrust (2 = ca. 250 g)",
+          null,
+          ""
+        ],
+        [
+          "2 EL",
+          null,
+          ""
+        ],
+        [
+          "Sesamöl",
+          null,
+          ""
+        ],
+        [
+          "4 EL",
+          null,
+          ""
+        ],
+        [
+          "Sojasauce",
+          null,
+          ""
+        ],
+        [
+          "2 EL",
+          null,
+          ""
+        ],
+        [
+          "Reisessig",
+          null,
+          ""
+        ],
+        [
+          "2",
+          null,
+          ""
+        ],
+        [
+          "Eier",
+          null,
+          ""
+        ],
+        [
+          "200 g",
+          null,
+          ""
+        ],
+        [
+          "Ramen (-Nudeln)",
+          null,
+          ""
+        ],
+        [
+          "1 - 2 EL",
+          null,
+          ""
+        ],
+        [
+          "geröstetes Sesamöl",
+          null,
+          ""
+        ],
+        [
+          "1 - 2",
+          null,
+          ""
+        ],
+        [
+          "Karotten",
+          null,
+          ""
+        ],
+        [
+          "Bund",
+          1,
+          ""
+        ],
+        [
+          "Frühlingszwiebel",
+          null,
+          ""
+        ],
+        [
+          "4",
+          null,
+          ""
+        ],
+        [
+          "Shiitakepilze",
+          null,
+          ""
+        ],
+        [
+          "1 Stück",
+          null,
+          ""
+        ],
+        [
+          "Ingwer (teelöffelgroß)",
+          null,
+          ""
+        ],
+        [
+          "einige Chiliflocke",
+          null,
+          ""
+        ],
+        [
+          "etwas frischer Koriander",
+          null,
+          ""
+        ]
+      ],
+      "category": "Sonstiges",
+      "servings": 4,
+      "steps": [
+        "Du benötigst: Topf, Schaumkelle, Kelle, Küchenpapier, Pfanne mit Deckel, Pfannenwender, Küchenmesser, Abtropfsieb, Gemüseschäler, Gemüsemesser, Schneidebrett",
+        "Schritt 1",
+        "1 große Hühnerkeule,",
+        "1,20 Liter Wasser,",
+        "1 TL Salz",
+        "Für die Hühnerbrühe die Hühnerkeule abbrausen und in einem großen Topf mit kaltem Wasser und Salz langsam zum Kochen bringen. Sobald das Wasser kocht, die Hitze reduzieren und alles etwa 30 Minuten leise köcheln lassen. Dabei unbedingt den aufkommenden Schaum (Eiweiß und Trübstoffe) mit einer Schaumkelle abschäumen und mit einer Kelle den Fettfilm abschöpfen.",
+        "Schritt 2",
+        "1 Karotte,",
+        "¼ Sellerieknolle,",
+        "1 große Zwiebel,",
+        "5 schwarze Pfefferkörner,",
+        "1 Lorbeerblatt,",
+        "einige Petersilienstiele",
+        "Währenddessen Karotte und Sellerie waschen, schälen und in Würfel schneiden. Die Zwiebel halbieren. Karotten, Sellerie, Zwiebel, Gewürze und Kräuter in den Topf geben und nochmals 30 Minuten köcheln lassen.",
+        "Mein Tipp",
+        "Brühe",
+        "Falls du die Brühe selbst kochst, kannst du die gekochte Hühnerkeule natürlich auch als Suppeneinlage verwenden. Wenn es mal schnell gehen soll, kann es auch ein gekaufter Hühnerfond sein.",
+        "Schritt 3",
+        "2 Hähnchenbrust,",
+        "2 EL Sesamöl,",
+        "2 EL Sojasauce,",
+        "2 EL Reisessig",
+        "Für die Suppeneinlage die Hähnchenbrüste trocken tupfen. Das Sesamöl in einer Pfanne erhitzen. Die Hähnchenbrüste darin jeweils pro Seiteca. 3 Minuten anbraten. Mit Sojasauce und Reisessig ablöschen, vom Herd nehmen und abgedeckt da. 5 Minuten ziehen lassen. Dann in dünne Scheiben schneiden.",
+        "Schritt 4",
+        "Foto: Maria Panzer / EINFACH KOCHEN",
+        "2 Eier,",
+        "200 g Ramen(-Nudeln),",
+        "1-2 EL geröstetes Sesamöl",
+        "Die Eier ca. 6 Minuten kochen, abkühlen lassen, schälen und vorsichtig mit dem Messer halbieren. Ramen-Nudeln nach Packungsangabe kochen, abgießen, abschrecken und mit dem gerösteten Sesamöl marinieren.",
+        "Schritt 5",
+        "Foto: Maria Panzer / EINFACH KOCHEN",
+        "1-2 Karotten,",
+        "1 Bund Frühlingszwiebel,",
+        "4 Shiitakepilze",
+        "Die Karotten waschen, schälen und in dünne Scheiben schneiden. Die Frühlingszwiebeln waschen, putzen und in dünne Ringe schneiden. Die Shiitake-Pilze in Scheiben schneiden.",
+        "Schritt 6",
+        "1 Stück Ingwer(teelöffelgroß),",
+        "2 EL Sojasauce,",
+        "einige Chiliflocken,",
+        "etwas frischer Koriander",
+        "Karotten, Frühlingszwiebeln und die Pilze in die Suppe geben und für ca. 2 Minuten köcheln lassen. Die gekochten Nudeln dazu geben. Den Ingwer schälen, fein hacken und dazugeben. Die Suppe mit Sojasauce und Chiliflocken abschmecken und auf Suppenschüsseln verteilen. Das geschnittene Hähnchen in die Suppe setzen. Die Eierhälften dazugeben und mit frischem Koriander servieren. Guten Appetit!",
+        "Mein Tipp",
+        "Miso",
+        "Wenn du deine Ramen-Suppe noch authentischer genießen magst, kannst du sie mit Miso, einer Paste aus fermentierten Sojabohnen ergänzen. Dazu einfach 1-2 TL Miso (erhältlich im Asia-Laden) in die Brühe rühren.",
+        "Mein Redaktionstipp"
+      ]
+    },
+    {
       "id": "e65a29d0-9871-42f8-8dfa-6b70c8f698f6",
       "title": "Rindsrouladen",
       "image": "https://raw.githubusercontent.com/bloechlm/recipes/main/recipe-images/3130f0d8-fa92-41ac-a0cc-4a5b65e41c5b.png",
